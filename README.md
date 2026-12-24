@@ -91,6 +91,7 @@ Beware of NetworkManager, it can change your resolvers at will.
 1. Download repository public key and add it to your APT
 ```
 gpg --fetch-keys https://deb.revertron.com/key.txt
+sudo mkdir -p /usr/local/apt-keys
 gpg --export F244E16645D86D62 | sudo tee /usr/local/apt-keys/alfis.gpg > /dev/null
 ```
 2. Add a repository path to sources list
